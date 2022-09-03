@@ -2,6 +2,6 @@ Star-92 is a MASSIVE 1.5m (ksp diameter) solid rocket stage, suitable as an repl
 
 Since I, Starkillerdude, am crazy, I made 3 other variants of that beast to complement your game even more!
 
-left to right: Star-75(A), B, C and D
+left to right: Star-92(A), B, C and D
 
 ![image](https://user-images.githubusercontent.com/109817308/188279334-33bc31cd-071a-4b38-9e70-429c8f8306ee.png)
